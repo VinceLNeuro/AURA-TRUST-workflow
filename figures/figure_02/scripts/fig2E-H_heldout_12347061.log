@@ -1,0 +1,45 @@
+Warning message:
+replacing previous import ‘S4Arrays::makeNindexFromArrayViewport’ by ‘DelayedArray::makeNindexFromArrayViewport’ when loading ‘SummarizedExperiment’ 
+Loading official GSE206325 SingleCellExperiment...
+Starting held-out CD4 mapping
+Warning: Feature names cannot have underscores ('_'), replacing with dashes ('-')
+Warning: The default method for RunUMAP has changed from calling Python UMAP via reticulate to the R-native UWOT using the cosine metric
+To use Python UMAP via reticulate, set umap.method to 'umap-learn' and metric to 'correlation'
+This message will be shown once per session
+Warning: Feature names cannot have underscores ('_'), replacing with dashes ('-')
+Warning: Layer counts isn't present in the assay object; returning NULL
+Warning: Layer counts isn't present in the assay object; returning NULL
+Warning: Layer counts isn't present in the assay object; returning NULL
+Computing nearest neighbors
+Running UMAP projection
+11:42:32 Read 88723 rows
+11:42:32 Processing block 1 of 1
+11:42:32 Commencing smooth kNN distance calibration using 1 thread with target n_neighbors = 30
+11:42:32 Initializing by weighted average of neighbor coordinates using 1 thread
+11:42:32 Commencing optimization for 67 epochs, with 2661690 positive edges
+Using method 'umap'
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+11:42:40 Finished
+Starting held-out CD8 mapping
+Warning: Feature names cannot have underscores ('_'), replacing with dashes ('-')
+Warning: Feature names cannot have underscores ('_'), replacing with dashes ('-')
+Warning: Layer counts isn't present in the assay object; returning NULL
+Warning: Layer counts isn't present in the assay object; returning NULL
+Warning: Layer counts isn't present in the assay object; returning NULL
+Computing nearest neighbors
+Running UMAP projection
+11:47:51 Read 236370 rows
+11:47:51 Processing block 1 of 1
+11:47:51 Commencing smooth kNN distance calibration using 1 thread with target n_neighbors = 30
+11:47:52 Initializing by weighted average of neighbor coordinates using 1 thread
+11:47:54 Commencing optimization for 67 epochs, with 7091100 positive edges
+Using method 'umap'
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+11:48:11 Finished
+real 652.30
+user 533.96
+sys 14.88

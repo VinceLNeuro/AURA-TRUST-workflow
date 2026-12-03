@@ -1,0 +1,22 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+renv/library/
+renv/staging/
+
+# Large datasets (to be uploaded to Zenodo)
+figures/data/
+
+figures/figure_01/output/*.rds
+
+figures/figure_02/output/archive_GSE206325_TRUST_validation_atlas_mapped
+figures/figure_02/output/*.rds
+figures/figure_02/output/GSE206325_TRUST_validation_heldout/cache/
+
+figures/prepare_cd8_cohorts/harmonized_single_cell_mapping/CD4_atlas_balanced_mapping_reference.rds
+figures/prepare_cd8_cohorts/harmonized_single_cell_mapping/CD8_balanced_locked_reference.rds
+figures/prepare_cd8_cohorts/harmonized_single_cell_mapping/unprocessed_ref/
+
+figures/figure_03/data/projection_inputs/deconv_results_07_06_2026/deconv_results.html
+

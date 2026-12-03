@@ -1,0 +1,255 @@
+module purge
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
+module load r/4.6.0
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
+
+Rscript --vanilla run_sigNATURE_simulation.R
+Loading required package: SeuratObject
+Loading required package: sp
+
+Attaching package: ‘SeuratObject’
+
+The following objects are masked from ‘package:base’:
+
+    intersect, t
+
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+
+
+==================== CD8 compartment ====================
+Loading atlas object...
+  110218 cells, 14 depth-1 types
+  Cell types: CD8_c0_t-Teff, CD8_c1_Tex, CD8_c10_Teff_CD244, CD8_c11_Teff_SEMA4A, CD8_c12_Trm, CD8_c13_Tn_TCF7, CD8_c2_Teff, CD8_c3_Tn, CD8_c4_Tstr, CD8_c5_Tisg, CD8_c6_Tcm, CD8_c7_p-Tex, CD8_c8_Teff_KLRG1, CD8_c9_Tsen 
+
+Building depth-1 cellMarkers...
+Dataset: 110218 cells, 70777 genes
+Largest subclass/group object 23.8 Gb
+Slicing above 16 Gb
+Estimated minimum RAM required NA Gb
+14 cell subclasses
+Subclass analysis
+892 CD8_c13_Tn_TCF7  (3.42 secs)
+\c
+898 CD8_c12_Trm  (3.45 secs)
+\c
+1056 CD8_c11_Teff_SEMA4A  (3.76 secs)
+\c
+1228 CD8_c10_Teff_CD244  (4.06 secs)
+\c
+2591 CD8_c7_p-Tex  (9.2 secs)
+\c
+4085 CD8_c5_Tisg  (13.4 secs)
+\c
+4049 CD8_c6_Tcm  (13.3 secs)
+\c
+1720 CD8_c8_Teff_KLRG1  (5.87 secs)
+\c
+5319 CD8_c4_Tstr  (15.9 secs)
+\c
+1395 CD8_c9_Tsen  (4.96 secs)
+\c
+10511 CD8_c3_Tn  (25.2 secs)
+\c
+12965 CD8_c2_Teff  (30.6 secs)
+\c
+18371 CD8_c1_Tex  (41.4 secs)
+\c
+45138 CD8_c0_t-Teff ... (1.53 mins)
+\c
+Duration 1.53 mins
+\c
+284 marker genes
+  Done in 1.5 min
+
+Simulating pseudo-bulk (mode 2, times=3)...
+Creating sampling matrix (0.703 secs)
+Matrix multiplication (4.5 secs)
+Deconvolving...
+optimising compensation (8)
+analysing compensation
+`fit_d1$subclass$comp_amount`:
+      CD8_c0_t-Teff          CD8_c1_Tex  CD8_c10_Teff_CD244 CD8_c11_Teff_SEMA4A 
+          0.9298167           0.9991812           0.9858599           1.0000000 
+        CD8_c12_Trm     CD8_c13_Tn_TCF7         CD8_c2_Teff           CD8_c3_Tn 
+          0.9874653           1.0000000           1.0000000           0.9939791 
+        CD8_c4_Tstr         CD8_c5_Tisg          CD8_c6_Tcm        CD8_c7_p-Tex 
+          1.0000000           1.0000000           0.9985836           0.9788894 
+  CD8_c8_Teff_KLRG1         CD8_c9_Tsen 
+          1.0000000           0.9817369 
+Built-in metrics:
+                    pearson.rsq         Rsq      RMSE       bias        var
+CD8_c0_t-Teff         0.5544048 -0.60514860 5.7449263  4.6736840 11.1608555
+CD8_c1_Tex            0.9111178  0.84727821 1.6758149 -1.0780670  1.6461271
+CD8_c10_Teff_CD244    0.8221644  0.80447161 1.8607002 -0.5586822  3.1500795
+CD8_c11_Teff_SEMA4A   0.7776507  0.75534190 1.8788809 -0.1401369  3.5105551
+CD8_c12_Trm           0.4205749 -0.05019289 3.6841350  0.7356688 13.0316420
+CD8_c13_Tn_TCF7       0.9506862  0.90458231 1.3721017 -0.9132361  1.0486627
+CD8_c2_Teff           0.8073814  0.75670457 1.5368884 -0.6357894  1.9577977
+CD8_c3_Tn             0.9268737  0.92303215 1.1986171 -0.2677792  1.3649772
+CD8_c4_Tstr           0.8876000  0.81730176 1.5253094 -0.8851376  1.5431001
+CD8_c5_Tisg           0.9184233  0.86473042 1.4953382 -0.8371011  1.5352981
+CD8_c6_Tcm            0.9536803  0.93471095 1.1182342 -0.6016819  0.8884266
+CD8_c7_p-Tex          0.9554705  0.94372483 0.9476149  0.4232663  0.7188197
+CD8_c8_Teff_KLRG1     0.8770783  0.86788036 1.4511286 -0.2747918  2.0302636
+CD8_c9_Tsen           0.8207481  0.79004350 2.0586195  0.3597840  4.1084697
+
+Permutation test...
+  Pooled r = 0.8619, permutation p = 0.000999
+  Pooled CCC = 0.8595, permutation p = 0.000999
+Ignoring unknown labels:
+• xlab : "Observed"
+• ylab : "Predicted"
+
+Per-cell-type statistics:
+# A tibble: 14 × 8
+   cell_type       pearson_r p_value_raw  rmse   ccc n_samples p_value_adj sig  
+   <chr>               <dbl>       <dbl> <dbl> <dbl>     <int>       <dbl> <chr>
+ 1 CD8_c7_p-Tex        0.977    4.84e-17 0.948 0.971        25    5.34e-16 *    
+ 2 CD8_c6_Tcm          0.977    7.62e-17 1.12  0.967        25    5.34e-16 *    
+ 3 CD8_c13_Tn_TCF7     0.975    1.57e-16 1.37  0.949        25    7.32e-16 *    
+ 4 CD8_c3_Tn           0.963    1.47e-14 1.20  0.960        25    5.16e-14 *    
+ 5 CD8_c5_Tisg         0.958    5.20e-14 1.50  0.924        25    1.46e-13 *    
+ 6 CD8_c1_Tex          0.955    1.40e-13 1.68  0.921        25    3.27e-13 *    
+ 7 CD8_c4_Tstr         0.942    2.11e-12 1.53  0.914        25    4.22e-12 *    
+ 8 CD8_c8_Teff_KL…     0.937    5.93e-12 1.45  0.934        25    1.04e-11 *    
+ 9 CD8_c10_Teff_C…     0.907    4.27e-10 1.86  0.893        25    6.55e-10 *    
+10 CD8_c9_Tsen         0.906    4.68e-10 2.06  0.902        25    6.55e-10 *    
+11 CD8_c2_Teff         0.899    1.08e- 9 1.54  0.880        25    1.37e- 9 *    
+12 CD8_c11_Teff_S…     0.882    5.72e- 9 1.88  0.881        25    6.67e- 9 *    
+13 CD8_c0_t-Teff       0.745    1.97e- 5 5.74  0.495        25    2.12e- 5 *    
+14 CD8_c12_Trm         0.649    4.54e- 4 3.68  0.617        25    4.54e- 4 *    
+
+14/14 cell types significant (BH p < 0.05)
+`geom_smooth()` using formula = 'y ~ x'
+NULL
+
+All outputs saved to /ihome/hpark/til177/storage/ParkLab/Project_Shane_scRNA_AtlasNewDeconv/code/6_sigNATURE_simulation/CD8/
+
+
+==================== CD4 compartment ====================
+Loading atlas object...
+  171761 cells, 12 depth-1 types
+  Cell types: CD4_c0_Tcm, CD4_c1_Treg, CD4_c10_Tn_LEF1_ANKRD55, CD4_c11_Tisg, CD4_c2_Tn, CD4_c3_Tfh, CD4_c4_Tstr, CD4_c5_Tctl, CD4_c6_Tn_FHIT, CD4_c7_Tn_TCEA3, CD4_c8_Th17, CD4_c9_Tn_TCF7_SLC40A1 
+
+Building depth-1 cellMarkers...
+Dataset: 171761 cells, 70777 genes
+Largest subclass/group object 22.3 Gb
+Slicing above 16 Gb
+Estimated minimum RAM required NA Gb
+12 cell subclasses
+Subclass analysis
+829 CD4_c11_Tisg  (1.79 secs)
+\c
+3614 CD4_c10_Tn_LEF1_ANKRD55  (10.8 secs)
+\c
+4396 CD4_c7_Tn_TCEA3  (12.8 secs)
+\c
+7715 CD4_c6_Tn_FHIT  (21.8 secs)
+\c
+13945 CD4_c5_Tctl  (33.4 secs)
+\c
+14937 CD4_c4_Tstr  (36.1 secs)
+\c
+4156 CD4_c9_Tn_TCF7_SLC40A1  (12.6 secs)
+\c
+4616 CD4_c8_Th17  (14.7 secs)
+\c
+17012 CD4_c3_Tfh  (40.3 secs)
+\c
+28280 CD4_c2_Tn ... (1.03 mins)
+\c
+30031 CD4_c1_Treg ... (1.1 mins)
+\c
+42230 CD4_c0_Tcm ... (1.52 mins)
+\c
+Duration 1.52 mins
+\c
+235 marker genes
+  Done in 1.5 min
+
+Simulating pseudo-bulk (mode 2, times=3)...
+Creating sampling matrix (1.06 secs)
+Matrix multiplication (6.82 secs)
+Deconvolving...
+optimising compensation (8)
+analysing compensation
+`fit_d1$subclass$comp_amount`:
+             CD4_c0_Tcm             CD4_c1_Treg CD4_c10_Tn_LEF1_ANKRD55 
+              0.9710255               0.9987805               0.9611753 
+           CD4_c11_Tisg               CD4_c2_Tn              CD4_c3_Tfh 
+              0.9977843               0.9973817               1.0000000 
+            CD4_c4_Tstr             CD4_c5_Tctl          CD4_c6_Tn_FHIT 
+              1.0000000               1.0000000               0.9873705 
+        CD4_c7_Tn_TCEA3             CD4_c8_Th17  CD4_c9_Tn_TCF7_SLC40A1 
+              0.9949288               1.0000000               0.9829109 
+Built-in metrics:
+                        pearson.rsq        Rsq      RMSE        bias        var
+CD4_c0_Tcm                0.3382315  0.1634027 4.6626450  0.13259673 21.7226767
+CD4_c1_Treg               0.9899895  0.9763912 0.7665444 -0.52547773  0.3114634
+CD4_c10_Tn_LEF1_ANKRD55   0.7945277  0.7717295 2.5565814  0.80448545  5.8889115
+CD4_c11_Tisg              0.8041683  0.7536557 2.1873264 -0.81393557  4.1219058
+CD4_c2_Tn                 0.5981185  0.5312397 2.8913495 -0.87967774  7.5860688
+CD4_c3_Tfh                0.9806953  0.9574150 1.0383220 -0.73926408  0.5316012
+CD4_c4_Tstr               0.9775757  0.9546331 0.7643218 -0.47923243  0.3545241
+CD4_c5_Tctl               0.6629481  0.5443709 3.3786936  1.10843051 10.1869524
+CD4_c6_Tn_FHIT            0.8560312  0.8545694 1.5469765 -0.06282649  2.3891890
+CD4_c7_Tn_TCEA3           0.9176687  0.9113883 1.4008889 -0.17668072  1.9312737
+CD4_c8_Th17               0.9796202  0.9516069 1.1202058 -0.67366396  0.8010380
+CD4_c9_Tn_TCF7_SLC40A1    0.6187906 -0.5182136 5.8618110  2.30524603 29.0466685
+
+Permutation test...
+  Pooled r = 0.8420, permutation p = 0.000999
+  Pooled CCC = 0.8411, permutation p = 0.000999
+Ignoring unknown labels:
+• xlab : "Observed"
+• ylab : "Predicted"
+
+Per-cell-type statistics:
+# A tibble: 12 × 8
+   cell_type       pearson_r p_value_raw  rmse   ccc n_samples p_value_adj sig  
+   <chr>               <dbl>       <dbl> <dbl> <dbl>     <int>       <dbl> <chr>
+ 1 CD4_c1_Treg         0.995    1.67e-24 0.767 0.988        25    2.01e-23 *    
+ 2 CD4_c3_Tfh          0.990    3.20e-21 1.04  0.978        25    1.92e-20 *    
+ 3 CD4_c8_Th17         0.990    5.97e-21 1.12  0.973        25    2.39e-20 *    
+ 4 CD4_c4_Tstr         0.989    1.80e-20 0.764 0.976        25    5.39e-20 *    
+ 5 CD4_c7_Tn_TCEA3     0.958    5.79e-14 1.40  0.957        25    1.39e-13 *    
+ 6 CD4_c6_Tn_FHIT      0.925    3.69e-11 1.55  0.919        25    7.38e-11 *    
+ 7 CD4_c11_Tisg        0.897    1.31e- 9 2.19  0.882        25    2.24e- 9 *    
+ 8 CD4_c10_Tn_LEF…     0.891    2.28e- 9 2.56  0.876        25    3.43e- 9 *    
+ 9 CD4_c5_Tctl         0.814    7.34e- 7 3.38  0.794        25    9.79e- 7 *    
+10 CD4_c9_Tn_TCF7…     0.787    3.12e- 6 5.86  0.643        25    3.74e- 6 *    
+11 CD4_c2_Tn           0.773    5.81e- 6 2.89  0.754        25    6.34e- 6 *    
+12 CD4_c0_Tcm          0.582    2.29e- 3 4.66  0.581        25    2.29e- 3 *    
+
+12/12 cell types significant (BH p < 0.05)
+`geom_smooth()` using formula = 'y ~ x'
+NULL
+
+All outputs saved to /ihome/hpark/til177/storage/ParkLab/Project_Shane_scRNA_AtlasNewDeconv/code/6_sigNATURE_simulation/CD4/
+
+
+==================== Summary ====================
+
+CD8: 14/14 significant (BH p < 0.05)
+  Pooled r = 0.862, permutation p = < 0.001
+  Per-type r: median=0.939, range=[0.649, 0.977]
+  Per-type RMSE: median=1.531
+
+CD4: 12/12 significant (BH p < 0.05)
+  Pooled r = 0.842, permutation p = < 0.001
+  Per-type r: median=0.911, range=[0.582, 0.995]
+  Per-type RMSE: median=1.867
+
+Done.
+

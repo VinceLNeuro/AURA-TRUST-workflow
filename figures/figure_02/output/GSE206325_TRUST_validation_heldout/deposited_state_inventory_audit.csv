@@ -1,0 +1,13 @@
+"lineage","deposited_state","n_cells","n_patients"
+"CD4","1-Tfh-like",15391,25
+"CD4","2-Th1 GZMK",5163,25
+"CD4","3-Th1/Th17",4975,24
+"CD4","4-Effector-Memory",30957,25
+"CD4","5-Memory",44724,25
+"CD8","1-Dysfunctional-terminal",17150,25
+"CD8","2-Dysfunctional-progenitor",2630,25
+"CD8","3-Dysfunctional-Proliferating",6866,25
+"CD8","4-Dysfunctional-effector",49711,25
+"CD8","5-Effector",63876,25
+"CD8","6-Memory",55214,25
+"CD8","7-Cytotoxic",57238,25
