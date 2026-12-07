@@ -1,7 +1,4 @@
 # Select states and encode response for the D/F projection plots.
-# Source via the Figure 3 scripts from the AURA-TRUST-workflow root.
-# Adapted from VS/analysis/signature_bulk_extension/R/analysis_helpers.R.
-# Inputs, return values and file outputs are described at each function.
 
 # Return the features from an ID-plus-state table; assumes sample_id is its only non-state column.
 state_columns <- function(df) {

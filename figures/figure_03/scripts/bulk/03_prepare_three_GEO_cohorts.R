@@ -1,7 +1,7 @@
 # Prepare the three staged GEO expression matrices and sample annotations.
-# Inputs: seven gzipped files in public_ici. Outputs: standardized expression, metadata and manifest CSVs.
+# Inputs: seven gzipped files in public_ici.
+# Outputs: standardized expression, metadata and manifest CSVs.
 # Adapted from VS/analysis/public_ici_extension/01_harmonize_public_bulk_inputs.R.
-# Run from the workflow root with Rscript figures/figure_03/scripts/bulk/03_prepare_three_GEO_cohorts.R
 
 # 1. Input and output directories
 raw_dir <- "figures/data/bulk_val/public_ici"
@@ -76,7 +76,7 @@ ns_meta$timepoint <- "pretreatment"
 ns_meta$pfs_days <- suppressWarnings(as.numeric(ns_meta$pfs.time))
 ns_meta$response_endpoint <- "90-day PFS clinical benefit (not RECIST response)"
 ns_meta$response <- ifelse(ns_meta$pfs_days >= 90, "R", "NR")
-ns_meta$response_binary <- ifelse(ns_meta$response == "R", 1L, 0L)
+ns_meta$response_binary <- ifelse(ns_meta$response == "R", 1, 0)
 
 ns_expr_df <- read.delim(gzfile(file.path(raw_dir, "GSE135222_expression.tsv.gz")),
                          check.names = FALSE, stringsAsFactors = FALSE)
@@ -139,8 +139,8 @@ hcc_meta$response <- ifelse(
   hcc_norm %in% c("CR", "PR", "R", "RESPONDER", "RESPONSE"), "R",
   ifelse(hcc_norm %in% c("SD", "PD", "NR", "NONRESPONDER", "NON-RESPONDER"), "NR", NA)
 )
-hcc_meta$response_binary <- ifelse(hcc_meta$response == "R", 1L,
-                                   ifelse(hcc_meta$response == "NR", 0L, NA_integer_))
+hcc_meta$response_binary <- ifelse(hcc_meta$response == "R", 1,
+                                   ifelse(hcc_meta$response == "NR", 0, NA_integer_))
 hcc_meta$response_endpoint <- "anti-PD-1 clinical response as deposited in GEO metadata"
 write.csv(hcc_meta, file.path(out_dir, "GSE202069_metadata.csv"), row.names = FALSE)
 
@@ -149,6 +149,8 @@ hcc_expr <- read.delim(gzfile(file.path(raw_dir, "GSE202069_tpm.txt.gz")),
 names(hcc_expr)[1] <- "gene_symbol"
 write.csv(hcc_expr, file.path(out_dir, "GSE202069_gene_tpm.csv"), row.names = FALSE)
 
+
+#### save manifests ####
 manifest <- data.frame(
   cohort = c("GSE135222", "GSE176307", "GSE202069"),
   cancer_type = c("NSCLC", "metastatic urothelial cancer", "hepatocellular carcinoma"),

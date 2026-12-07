@@ -2,7 +2,6 @@
 # Inputs: prepared gene expression CSVs and balanced marker RDS files.
 # Outputs: *_state_proportions.csv, *_deconvolution.rds and a QC CSV.
 # Adapted from VS/analysis/public_ici_extension/05_deconvolve_public_bulk.R.
-# Run from the workflow root with Rscript figures/figure_03/scripts/bulk/05_deconvolve_public_cohorts.R
 
 suppressPackageStartupMessages(library(cellGeometry))
 
@@ -22,7 +21,22 @@ read_expression <- function(path) {
   genes <- as.character(d[[1]])
   x <- as.matrix(d[, -1, drop = FALSE])
   storage.mode(x) <- "double"
-  if (anyNA(genes) || any(!nzchar(genes)) || any(!is.finite(x)) || any(x < 0)) stop("Invalid expression input: ", path)
+
+  if (anyNA(genes)) stop("Missing gene symbol in ", path)
+
+  n_blank <- sum(genes == "")
+  if (n_blank > 0) {
+    if (basename(path) != "IMvigor210_gene_tpm.csv") {
+      stop("Empty gene symbol in ", path)
+    }
+    message("IMvigor210: retaining ", n_blank, " unnamed row(s) as in the original input")
+  }
+
+  if (any(!is.finite(x)) || any(x < 0)) {
+    stop("Non-finite or negative expression in ", path)
+  }
+
+  # if (anyNA(genes) || any(!nzchar(genes)) || any(!is.finite(x)) || any(x < 0)) stop("Invalid expression input: ", path)
   rownames(x) <- genes
   x
 }
@@ -80,6 +94,7 @@ for (cohort in names(datasets)) {
   }
   rm(expr); invisible(gc())
 }
+
 qc_path <- file.path(base, "public_bulk_deconvolution_qc.csv")
 new_qc <- if (length(qc)) do.call(rbind, qc) else data.frame()
 if (file.exists(qc_path)) {

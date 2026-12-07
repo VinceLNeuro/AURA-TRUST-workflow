@@ -1,0 +1,5 @@
+"cohort","cancer_type","modality","expression_samples","response_eligible_samples","endpoint","status"
+"GSE135222","NSCLC","bulk RNA-seq",27,27,"90-day PFS clinical benefit (not RECIST)","harmonized_endpoint_sensitivity_only"
+"GSE176307","metastatic urothelial cancer","bulk RNA-seq",92,0,"pending individual objective-response labels","pending_response_metadata"
+"GSE202069","hepatocellular carcinoma","bulk RNA-seq",66,0,"anti-PD-1 response field from GEO metadata","pending_response_metadata"
+"IMvigor210","metastatic urothelial cancer","bulk RNA-seq",192,192,"best overall response (binary R/NR)","harmonized_primary_response_extension"

@@ -1,7 +1,4 @@
 # Prepare cohort state profiles and metadata.
-# Source via the Figure 3 scripts from the AURA-TRUST-workflow root.
-# Adapted from VS/analysis/signature_bulk_extension/R/cohort_inputs.R.
-# Inputs, return values and file outputs are described at each function.
 
 metadata_columns <- c("sid", "pid", "sample_id", "patient_id", "treatment", "response", "study", "cohort")
 

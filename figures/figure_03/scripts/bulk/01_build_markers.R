@@ -1,8 +1,6 @@
 # Build CD8 and CD4 balanced marker models from the original Seurat references.
-# Adapted from VS/analysis/public_ici_extension/03_build_balanced_atlas_markers.R.
-# Inputs: CD8_Obj.rds and CD4.rds. Outputs: two *_balanced_cellMarkers.rds and a sampling CSV.
-# Run from /ix/hpark/tvl/AURA-TRUST-workflow with
-# Rscript figures/figure_03/scripts/bulk/01_build_markers.R
+# Inputs: CD8.rds and CD4.rds.
+# Outputs: two *_balanced_cellMarkers.rds and a sampling CSV.
 
 suppressPackageStartupMessages({
   library(Seurat)
@@ -11,14 +9,14 @@ suppressPackageStartupMessages({
 
 # 1. Paths and original sampling settings
 set.seed(177)
-max_cells_per_state <- 2500L
+max_cells_per_state <- 2500
 # cellGeometry uses forked mclapply; Windows requires a single worker.
-cores <- 1L
+cores <- 1
 out_dir <- "figures/figure_03/output/bulk/harmonized"
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 references <- c(
-  CD8 = "figures/data/reference/CD8_Obj.rds",
+  CD8 = "figures/data/reference/CD8.rds",
   CD4 = "figures/data/reference/CD4.rds"
 )
 
@@ -73,7 +71,7 @@ for (lineage in names(references)) {
     sliceMem = 8
   )
   attr(mk, "reference_file") <- normalizePath(references[[lineage]], winslash = "/", mustWork = TRUE)
-  attr(mk, "sampling_seed") <- 177L
+  attr(mk, "sampling_seed") <- 177
   attr(mk, "max_cells_per_state") <- max_cells_per_state
   saveRDS(mk, cache, compress = "xz")
   rm(obj, counts, mk); invisible(gc())

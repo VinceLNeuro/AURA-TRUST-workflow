@@ -1,11 +1,9 @@
 # Extract just the five clinical fields from the four archived publication tables.
-# Inputs: four historical *_deconv.csv files. Outputs: four *_samples.csv files for script 02.
+# Inputs: four historical *_deconv.csv files.
+# Outputs: four *_samples.csv files for script 02.
 # Run once if using the archived sample selection. No archived state estimates are imported.
-# Run from /ix/hpark/tvl/AURA-TRUST-workflow with
-# Rscript figures/figure_03/scripts/bulk/00_export_sample_manifests.R
 
-# 1. Directories. For a local export, set archive_dir to the OneDrive archive
-# and manifest_dir to the folder whose four CSVs will be staged on CRC.
+# 1. Directories
 archive_dir <- "figures/figure_03/data/projection_inputs/deconv_results_07_06_2026"
 manifest_dir <- "figures/figure_03/data/bulk_sample_manifests"
 dir.create(manifest_dir, recursive = TRUE, showWarnings = FALSE)

@@ -1,0 +1,3 @@
+"cohort","lineage","n_samples","signature_genes_total","signature_genes_used","signature_gene_coverage","deconvolution_settings"
+"IMvigor210","CD8",192,285,263,0.92280701754386,"logged_bulk=FALSE;count_space=TRUE;weight_method=equal;adjust_comp=TRUE;use_filter=TRUE;arith_mean=FALSE;convert_bulk=FALSE"
+"IMvigor210","CD4",192,242,230,0.950413223140496,"logged_bulk=FALSE;count_space=TRUE;weight_method=equal;adjust_comp=TRUE;use_filter=TRUE;arith_mean=FALSE;convert_bulk=FALSE"

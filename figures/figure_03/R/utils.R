@@ -1,7 +1,4 @@
 # Path, identifier and CSV utilities.
-# Source via the Figure 3 scripts from the AURA-TRUST-workflow root.
-# Adapted from VS/analysis/signature_bulk_extension/R/utils.R.
-# Inputs, return values and file outputs are described at each function.
 
 # Use y when x is absent or entirely missing; returns the selected value.
 `%||%` <- function(x, y) {

@@ -2,8 +2,6 @@
 # Adapted from VS/analysis/public_ici_extension/05b_deconvolve_previous_bulk_harmonized.R.
 # Inputs: four expression CSVs, two balanced marker RDS files, optional publication manifests.
 # Outputs: per-cohort/lineage percentages and fits, four combined CSVs, and a QC table.
-# Run from /ix/hpark/tvl/AURA-TRUST-workflow with
-# Rscript figures/figure_03/scripts/bulk/02_deconvolve_four_cohorts.R
 
 library(cellGeometry)
 
@@ -13,6 +11,7 @@ marker_dir <- "figures/figure_03/output/bulk/harmonized"
 manifest_dir <- "figures/figure_03/data/bulk_sample_manifests"
 sample_set <- "publication"  # Or "all_expression_samples" for a new unannotated fit.
 stopifnot(sample_set %in% c("publication", "all_expression_samples"))
+
 out_dir <- if (sample_set == "publication") "figures/figure_03/output/bulk/harmonized_previous_bulk" else "figures/figure_03/output/bulk/all_expression_samples"
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 cohorts <- c(
@@ -35,7 +34,7 @@ read_expression <- function(path, target_samples) {
   if (anyNA(genes) || any(!nzchar(genes))) stop("Missing gene names in ", path)
   if (anyDuplicated(genes)) stop("Duplicated gene names in ", path)
 
-  if (is.null(target_samples)) target_samples <- names(d)[-1L]
+  if (is.null(target_samples)) target_samples <- names(d)[-1]
   if (anyNA(target_samples) || any(!nzchar(target_samples)) || anyDuplicated(target_samples) || anyDuplicated(names(d)[-1L])) stop("Invalid sample IDs in ", path)
   missing_samples <- setdiff(target_samples, names(d))
   if (length(missing_samples)) {
@@ -105,10 +104,12 @@ for (cohort in names(cohorts)) {
       stop("Invalid proportion totals for ", cohort, " / ", lineage)
     }
 
+    #### SAVE ####
     prop_out <- data.frame(sample_id = rownames(prop), prop, check.names = FALSE)
     write.csv(prop_out, prop_path, row.names = FALSE)
     saveRDS(fit, fit_path, compress = "xz")
     lineage_outputs[[lineage]] <- prop
+
 
     qc[[paste(cohort, lineage, sep = "_")]] <- data.frame(
       cohort = cohort,

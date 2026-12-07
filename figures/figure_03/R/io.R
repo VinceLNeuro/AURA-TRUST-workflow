@@ -1,7 +1,4 @@
 # Read study tables and the combined projection inputs.
-# Source via the Figure 3 scripts from the AURA-TRUST-workflow root.
-# Adapted from VS/analysis/signature_bulk_extension/R/io.R.
-# Inputs, return values and file outputs are described at each function.
 
 sample_id_aliases <- c(
   "sample_id", "sampleid", "sample", "sample_name", "sample_barcode",

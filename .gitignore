@@ -19,4 +19,11 @@ figures/prepare_cd8_cohorts/harmonized_single_cell_mapping/CD8_balanced_locked_r
 figures/prepare_cd8_cohorts/harmonized_single_cell_mapping/unprocessed_ref/
 
 figures/figure_03/data/projection_inputs/deconv_results_07_06_2026/deconv_results.html
+figures/figure_03/output/bulk/ExperimentHub
+figures/figure_03/output/bulk/harmonized/*_deconvolution.rds
+figures/figure_03/output/bulk/harmonized/*_gene_expression.csv
+figures/figure_03/output/bulk/harmonized/*_gene_tpm.csv
+figures/figure_03/output/bulk/harmonized_previous_bulk/*_deconvolution.rds
+figures/figure_03/output/bulk/harmonized_previous_bulk/*_CD4_state_proportions.csv
+figures/figure_03/output/bulk/harmonized_previous_bulk/*_CD8_state_proportions.csv
 

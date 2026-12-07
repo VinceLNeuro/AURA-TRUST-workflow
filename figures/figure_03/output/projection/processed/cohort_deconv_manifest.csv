@@ -1,0 +1,5 @@
+"source_file","source_path","present","n_samples","n_state_columns","n_common_state_columns"
+"17_169_deconv.csv","figures/figure_03/data/projection_inputs/deconv_results_07_06_2026/17_169_deconv.csv",TRUE,30,26,26
+"Aust_deconv.csv","figures/figure_03/data/projection_inputs/deconv_results_07_06_2026/Aust_deconv.csv",TRUE,44,26,26
+"Gide_deconv.csv","figures/figure_03/data/projection_inputs/deconv_results_07_06_2026/Gide_deconv.csv",TRUE,72,26,26
+"Riaz_deconv.csv","figures/figure_03/data/projection_inputs/deconv_results_07_06_2026/Riaz_deconv.csv",TRUE,49,26,26

@@ -1,7 +1,4 @@
 # Match projection inputs by sample identifier.
-# Source via the Figure 3 scripts from the AURA-TRUST-workflow root.
-# Adapted from VS/analysis/signature_bulk_extension/R/metadata_matching.R.
-# Inputs, return values and file outputs are described at each function.
 
 # Align metadata to state_matrix by sample_id; optionally retry unmatched IDs after normalization.
 # Returns the matched rows and counts of matched/unmatched IDs for the caller's diagnostic table.

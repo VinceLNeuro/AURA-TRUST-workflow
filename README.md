@@ -38,7 +38,7 @@ In addition to Liu and Yost, the multi-cohort single-cell analyses use four prep
 
 ### Bulk RNA-seq
 
-[PLACEHOLD]
+The workflow uses eight bulk RNA-seq cohorts. Four cohorts contribute to both the cross-platform projection (Fig 3D and 3F) and the cohort composition analysis (Fig 3E): Davar trial 17-169 (17_169), Lee (Aust), Gide, and Riaz. Four additional cohorts contribute to the composition analysis: GSE135222, GSE176307, GSE202069, and IMvigor210. Detailed preparation steps and scripts can be seen in [figures/figure_03/README.md](figures/figure_03/README.md).
 
 
 ## Figure index
