@@ -1,0 +1,8 @@
+"cohort","Display name","modality","Cancer type","Treatment regimen","treatment_group"
+"Aust","Lee et al.","bulk","Melanoma","Anti-PD-1","Anti-PD-1 only"
+"Riaz","Riaz et al.","bulk","Melanoma","Anti-PD-1","Anti-PD-1 only"
+"17169-sc","Davar et al. (single-cell)","single_cell","Melanoma","TLR9 agonist + anti-PD-1","Combination / mixed-arm"
+"Gide","Gide et al.","bulk","Melanoma","Anti-PD-1 +/- anti-CTLA-4","Combination / mixed-arm"
+"Huuhtanen","Huuhtanen et al.","single_cell","Melanoma","Anti-PD-1 + anti-LAG-3","Combination / mixed-arm"
+"Sade","Sade-Feldman et al.","single_cell","Melanoma","Anti-PD-1 +/- anti-CTLA-4","Combination / mixed-arm"
+"VIG","Cillo et al.","single_cell","Melanoma","Anti-PD-1 +/- anti-LAG-3","Combination / mixed-arm"

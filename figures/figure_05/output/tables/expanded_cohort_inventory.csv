@@ -1,0 +1,12 @@
+"cohort","modality","n","responders","nonresponders"
+"17_169","bulk",30,16,14
+"Aust","bulk",44,22,22
+"Gide","bulk",72,40,32
+"IMvigor210","bulk",192,25,167
+"Riaz","bulk",49,10,39
+"17169-sc","single_cell",22,12,10
+"Huuhtanen","single_cell",6,3,3
+"Liu","single_cell",13,9,4
+"Sade","single_cell",16,7,9
+"VIG","single_cell",12,9,3
+"Yost","single_cell",9,4,5

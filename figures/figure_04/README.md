@@ -22,7 +22,7 @@ Figure 4 starts from the saved sample profiles generated for earlier figures. Th
 figures/figure_03/output/projection/processed/response_prediction_*
 figures/figure_03/output/bulk/harmonized/IMvigor210_*
 figures/figure_03/output/bulk/harmonized_previous_bulk/{17_169,Aust,Gide,Riaz}_deconv_harmonized_percent.csv
-figures/prepare_cd8_cohorts/harmonized_single_cell_mapping/{Liu,Yost,17169_sc,VIG,Sade,Huuhtanen}_CD8_baseline_proportions.csv`
+figures/prepare_cd8_cohorts/harmonized_single_cell_mapping/{Liu,Yost,17169_sc,VIG,Sade,Huuhtanen}_CD8_baseline_proportions.csv
 
 # Calculate plotting stats (02_compute_panel_tables.R)
 figures/figure_04/output/tables/fig4_cohort_state_effects.csv
